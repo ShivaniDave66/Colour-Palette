@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour Palette Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Colour Palette Generator</h1>
+
+        <button id="generate-btn">
+            <i class="fas fa-sync-alt"></i>
+            Generate Palette
+        </button>
+
+        <div class="palette-container">
+
+            <!-- RANDOM GENERATOR ROW -->
+            <div class="palette-row" id="generator-row">
+                <div class="color-box">
+                    <div class="color" style="background-color: #E1F5FE;"></div>
+                    <div class="color-info"><span class="hex-value">#E1F5FE</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                </div>
+                <div class="color-box">
+                    <div class="color" style="background-color: #B3E5FC;"></div>
+                    <div class="color-info"><span class="hex-value">#B3E5FC</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                </div>
+                <div class="color-box">
+                    <div class="color" style="background-color: #81D4FA;"></div>
+                    <div class="color-info"><span class="hex-value">#81D4FA</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                </div>
+                <div class="color-box">
+                    <div class="color" style="background-color: #4FC3F7;"></div>
+                    <div class="color-info"><span class="hex-value">#4FC3F7</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                </div>
+                <div class="color-box">
+                    <div class="color" style="background-color: #29B6F6;"></div>
+                    <div class="color-info"><span class="hex-value">#29B6F6</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                </div>
+            </div>
+
+            <h2>Popular Colour Palettes</h2>
+
+            <!-- SET 1: Ocean Breeze -->
+            <div class="palette-section">
+                <h3>Ocean Breeze</h3>
+                <div class="palette-row">
+                    <div class="color-box">
+                        <div class="color" style="background-color: #CAF0F8;"></div>
+                        <div class="color-info"><span class="hex-value">#CAF0F8</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #90E0EF;"></div>
+                        <div class="color-info"><span class="hex-value">#90E0EF</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #00B4D8;"></div>
+                        <div class="color-info"><span class="hex-value">#00B4D8</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #0077B6;"></div>
+                        <div class="color-info"><span class="hex-value">#0077B6</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #03045E;"></div>
+                        <div class="color-info"><span class="hex-value">#03045E</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SET 2: Earthy Sunset -->
+            <div class="palette-section">
+                <h3>Earthy Sunset</h3>
+                <div class="palette-row">
+                    <div class="color-box">
+                        <div class="color" style="background-color: #264653;"></div>
+                        <div class="color-info"><span class="hex-value">#264653</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #2A9D8F;"></div>
+                        <div class="color-info"><span class="hex-value">#2A9D8F</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #E9C46A;"></div>
+                        <div class="color-info"><span class="hex-value">#E9C46A</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #F4A261;"></div>
+                        <div class="color-info"><span class="hex-value">#F4A261</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #E76F51;"></div>
+                        <div class="color-info"><span class="hex-value">#E76F51</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SET 3: Forest Mint -->
+            <div class="palette-section">
+                <h3>Forest Mint</h3>
+                <div class="palette-row">
+                    <div class="color-box">
+                        <div class="color" style="background-color: #D8F3DC;"></div>
+                        <div class="color-info"><span class="hex-value">#D8F3DC</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #95D5B2;"></div>
+                        <div class="color-info"><span class="hex-value">#95D5B2</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #52B788;"></div>
+                        <div class="color-info"><span class="hex-value">#52B788</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #2D6A4F;"></div>
+                        <div class="color-info"><span class="hex-value">#2D6A4F</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #1B4332;"></div>
+                        <div class="color-info"><span class="hex-value">#1B4332</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SET 4: Pastel Dream -->
+            <div class="palette-section">
+                <h3>Pastel Dream</h3>
+                <div class="palette-row">
+                    <div class="color-box">
+                        <div class="color" style="background-color: #CDB4DB;"></div>
+                        <div class="color-info"><span class="hex-value">#CDB4DB</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #FFC8DD;"></div>
+                        <div class="color-info"><span class="hex-value">#FFC8DD</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #FFAFCC;"></div>
+                        <div class="color-info"><span class="hex-value">#FFAFCC</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #BDE0FE;"></div>
+                        <div class="color-info"><span class="hex-value">#BDE0FE</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #A2D2FF;"></div>
+                        <div class="color-info"><span class="hex-value">#A2D2FF</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SET 5: Vibrant Pop -->
+            <div class="palette-section">
+                <h3>Vibrant Pop</h3>
+                <div class="palette-row">
+                    <div class="color-box">
+                        <div class="color" style="background-color: #FFBE0B;"></div>
+                        <div class="color-info"><span class="hex-value">#FFBE0B</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #FB5607;"></div>
+                        <div class="color-info"><span class="hex-value">#FB5607</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #FF006E;"></div>
+                        <div class="color-info"><span class="hex-value">#FF006E</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #8338EC;"></div>
+                        <div class="color-info"><span class="hex-value">#8338EC</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                    <div class="color-box">
+                        <div class="color" style="background-color: #3A86FF;"></div>
+                        <div class="color-info"><span class="hex-value">#3A86FF</span><i class="far fa-copy copy-btn" title="Copy to clipboard"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p>
+                Created by <strong>Shivani Dave</strong>
+                <a href="https://github.com/ShivaniDave66/Colour-Palette" target="_blank" rel="noopener noreferrer" title="View GitHub Repository">
+                    <i class="fab fa-github"></i>
+                </a>
+            </p>
+        </footer>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
