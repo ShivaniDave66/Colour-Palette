@@ -11,7 +11,7 @@ A clean, responsive web application that generates random 5-color hex palettes a
 [![Cloudflare Pages](https://shieldcn.dev/badge/cloudflare-pages)](#)
 [![License: MIT](https://shieldcn.dev/badge/license-MIT)](#license)
 
-**[Live Demo]()** <!-- Add your Cloudflare Pages URL inside the parentheses once deployed -->
+**[Live Demo](https://colour-palette-e6t.pages.dev/)**
 
 </div>
 
